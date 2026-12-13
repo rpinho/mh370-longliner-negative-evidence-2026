@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/*.csv
+data/*.zip
+data/*.nc
+data/*.npz
+data/ocean/
+.DS_Store

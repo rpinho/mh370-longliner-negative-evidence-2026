@@ -1,0 +1,35 @@
+{
+  "plume_crosscheck": {
+    "n_lats_with_ge5_gdp_drifters": 21,
+    "median_gdp_drifters_per_lat": 76.0,
+    "min_gdp_drifters_per_lat": 41,
+    "max_gdp_drifters_per_lat": 86,
+    "median_june_centroid_dlat_deg": 1.7975887641738062,
+    "median_june_centroid_dlon_deg": 1.3986400075286696,
+    "median_occupancy_cosine_sim": 0.7853023254851678
+  },
+  "null_suite": {
+    "n_spatial_perm": 2000,
+    "n_scrambled_hist": 2000,
+    "n_injections": 1000,
+    "total_trials": 5000,
+    "perm_logbf_a_p50": 0.3845756517654034,
+    "perm_logbf_a_p95": 1.1620214281286536,
+    "perm_logbf_a_p99": 1.7628616815849207,
+    "perm_logbf_b_p95": 0.30549892750114777,
+    "perm_logbf_c_p95": 0.034833626283000935,
+    "hist_logbf_a_p50": 0.8518327053699455,
+    "hist_logbf_a_p95": 3.4860954014850773,
+    "hist_logbf_a_p99": 4.786052283363287,
+    "hist_logbf_b_p95": 0.6903415208581949,
+    "hist_logbf_c_p95": 0.10450181163851552,
+    "high_effort_exclusion_recovery_rate_a": 1.0,
+    "high_effort_exclusion_recovery_rate_b": 1.0,
+    "positive_sighting_localization_within_3deg_rate": 0.9233333333333333,
+    "low_effort_false_exclusion_rate_bf10_a": 0.0,
+    "low_effort_false_exclusion_rate_bf10_b": 0.0,
+    "low_effort_false_exclusion_rate_bf10_c": 0.0
+  },
+  "runtime_sec": 7.43,
+  "peak_rss_gb": 0.2047
+}
