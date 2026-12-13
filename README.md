@@ -1,5 +1,8 @@
 # MH370 Pelagic Longliner Negative Evidence (March–June 2014)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25164980.svg)](https://doi.org/10.5281/zenodo.25164980)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](LICENSE)
+
 A pre-registered, blind-refereed Bayesian negative-evidence audit testing whether the absence of confirmed Malaysia Airlines Flight 370 (MH370) floating debris sightings from commercial pelagic longline fishing fleets during **March–June 2014** can exclude any candidate 7th-arc crash latitude in `20°S–40°S`.
 
 ## Key Finding: Clean Null / Insufficient Negative Evidence
@@ -52,6 +55,14 @@ To re-run the full pre-unblinding and unblinding pipelines from raw public datas
 python -m src.run_pre_unblind
 python -m src.run_unblind
 ```
+
+## Citation
+
+If you use this code, data, or analysis, please cite:
+
+> Pinho, R. (2026). *Pelagic Longliner Negative Evidence Along the MH370 7th Arc (March–June 2014): Pre-Registered Null-Result Analysis Using Official IOTC Effort and Dual Drift Plume Engines* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25164980 (Concept DOI: `10.5281/zenodo.25164979`).
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ## AI-Assistance Disclosure
 

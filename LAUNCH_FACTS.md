@@ -5,7 +5,7 @@
 
 ## Publication & Provenance
 - **Repository:** https://github.com/rpinho/mh370-longliner-negative-evidence-2026
-- **Zenodo DOI:** (pending minting — will be updated immediately upon Zenodo publication)
+- **Zenodo DOI:** https://doi.org/10.5281/zenodo.25164980 (Concept DOI: `10.5281/zenodo.25164979`; Record: https://zenodo.org/records/25164980)
 - **Author:** Ricardo Pinho (ORCID: `0009-0006-2744-2599`)
 - **AI-Assistance Disclosure:** Directed by Ricardo Pinho; analysis and independent blind CLEAN_ROOM refereeing (R1) performed by AI agents; numbers reproduced from a fresh clone. Not externally peer-reviewed.
 - **Independent Blind Referee Verdict:** R1 **`VERDICT: ACCEPT`** (`8/8` pytest passed; peak RSS `< 0.22 GB` across all scripts; fresh-clone bit-for-bit reproducibility verified — see `REFEREE_R1.md`).
